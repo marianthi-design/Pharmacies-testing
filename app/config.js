@@ -7,3 +7,4 @@ module.exports = {
   // Port to run the prototype on locally
   port: 3000
 }
+
