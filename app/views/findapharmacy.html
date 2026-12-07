@@ -1,15 +1,7 @@
 {% extends "layout.html" %}
 
-{% from "textarea/macro.njk" import textarea %}
+{% from "button/macro.njk" import button %}
 
-{{ textarea({
-  label: {
-    text: "Provide a reason for continuing"
-  },
-  hint: {
-    text: "Explain the clinical decision for continuing despite a recent mammogram"
-  },
-  rows: "3",
-  id: "example-right-size",
-  name: "exampleRightSize"
+{{ button({
+  text: "Continue"
 }) }}
